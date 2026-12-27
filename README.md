@@ -55,9 +55,9 @@
 <p>Interactive GTA VI map with progress tracking: 18,000+ markers, import from a decrypted PS5 save, English and Polish. Progress stays on your device.</p>
 
 <p>
-  <a href="https://thebiggestmatrix.github.io/leonidacompanion/"><img src="https://img.shields.io/badge/Map-open_in_browser-f5a623?style=for-the-badge&labelColor=16161d" alt="Map: open in browser"></a>
-  <a href="https://github.com/thebiggestmatrix/leonidacompanion/releases/latest"><img src="https://img.shields.io/badge/Android-download_APK-2f9e6e?style=for-the-badge&labelColor=16161d&logo=android&logoColor=white" alt="Android: download APK"></a>
-  <a href="https://github.com/thebiggestmatrix/leonidacompanion"><img src="https://img.shields.io/badge/Code-source-2b3240?style=for-the-badge&labelColor=16161d&logo=github&logoColor=white" alt="Code: source"></a>
+  <a href="https://thebiggestmatrix.github.io/Leonida-Companion/"><img src="https://img.shields.io/badge/Map-open_in_browser-f5a623?style=for-the-badge&labelColor=16161d" alt="Map: open in browser"></a>
+  <a href="https://github.com/thebiggestmatrix/Leonida-Companion/releases/latest"><img src="https://img.shields.io/badge/Android-download_APK-2f9e6e?style=for-the-badge&labelColor=16161d&logo=android&logoColor=white" alt="Android: download APK"></a>
+  <a href="https://github.com/thebiggestmatrix/Leonida-Companion"><img src="https://img.shields.io/badge/Code-source-2b3240?style=for-the-badge&labelColor=16161d&logo=github&logoColor=white" alt="Code: source"></a>
 </p>
 
 <p><sub>Unofficial fan project. Map tiles from <a href="https://map.gtadb.org">gtadb.org</a> (CC BY 4.0).</sub></p>
