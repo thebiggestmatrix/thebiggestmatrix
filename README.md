@@ -48,9 +48,9 @@
 
 <h2>Side project</h2>
 
-<a href="https://thebiggestmatrix.github.io/leonidacompanion/"><img src="https://raw.githubusercontent.com/thebiggestmatrix/leonidacompanion/main/docs/screenshot.png" alt="Leonida Companion map with category filters, progress counter and a marker card" width="100%"></a>
+<a href="https://github.com/thebiggestmatrix/Leonida-Companion"><img src="https://raw.githubusercontent.com/thebiggestmatrix/leonidacompanion/main/docs/screenshot.png" alt="Leonida Companion map with category filters, progress counter and a marker card" width="100%"></a>
 
-<h3><a href="https://github.com/thebiggestmatrix/leonidacompanion">Leonida Companion</a></h3>
+<h3><a href="https://github.com/thebiggestmatrix/Leonida-Companion">Leonida Companion</a></h3>
 
 <p>Interactive GTA VI map with progress tracking: 18,000+ markers, import from a decrypted PS5 save, English and Polish. Progress stays on your device.</p>
 
