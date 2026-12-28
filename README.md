@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" alt="thebiggestmatrix. FiveM scripts and game maps. F5 Studio. Screenshots of the projects below." width="100%"></p>
+<p align="center"><img src="assets/banner.jpg" alt="thebiggestmatrix. FiveM scripts, maps and a browser. F5 Studio. Screenshots of the projects below." width="100%"></p>
 
 <p align="center">
   <a href="https://f5stud.io"><img src="https://img.shields.io/badge/Store-f5stud.io-f5a623?style=for-the-badge&labelColor=16161d" alt="Store: f5stud.io"></a>
@@ -46,7 +46,18 @@
   </tr>
 </table>
 
-<h2>Side project</h2>
+<h2>My own projects</h2>
+
+<a href="https://mellow-browser.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thebiggestmatrix/Mellow/main/landing/img/window-en-dark.webp"><img src="https://raw.githubusercontent.com/thebiggestmatrix/Mellow/main/landing/img/window-en-light.webp" alt="A Mellow window with a thin address and tab bar above a page showing a painting of a tree in bloom" width="100%"></picture></a>
+
+<h3><a href="https://github.com/thebiggestmatrix/Mellow">Mellow</a></h3>
+
+<p>A desktop browser for Windows and Linux with one thin bar. It blocks ads and trackers from the first launch, with no telemetry, accounts or AI features. Built with Electron and TypeScript.</p>
+
+<p>
+  <a href="https://mellow-browser.github.io/#download"><img src="https://img.shields.io/badge/Mellow-download-d9467c?style=for-the-badge&labelColor=16161d" alt="Mellow: download"></a>
+  <a href="https://github.com/thebiggestmatrix/Mellow"><img src="https://img.shields.io/badge/Code-source-2b3240?style=for-the-badge&labelColor=16161d&logo=github&logoColor=white" alt="Code: source"></a>
+</p>
 
 <a href="https://github.com/thebiggestmatrix/Leonida-Companion"><img src="https://raw.githubusercontent.com/thebiggestmatrix/leonidacompanion/main/docs/screenshot.png" alt="Leonida Companion map with category filters, progress counter and a marker card" width="100%"></a>
 
